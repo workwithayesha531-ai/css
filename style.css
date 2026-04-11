@@ -1,0 +1,80 @@
+.sup{
+    color: white;
+}
+.spn{
+    color: blueviolet;
+}
+button{
+    color: blueviolet;
+    background-color: black;
+}
+
+
+.hii{
+    border-radius: 2px solid blueviolet;
+    border-color: blueviolet;
+    margin: 40px;
+}
+.helo{
+    color: blueviolet;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+}
+.para{
+    color: white;
+}
+.child{
+    text-align: center;
+}
+.feel{
+    color: white;
+    letter-spacing: 2px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.helo{
+    text-shadow: 2px 2px 2px white;
+}
+button{
+    border-color: blueviolet;
+    border-radius: 2px;
+}
+.two{
+    background-color: blueviolet;
+    border-radius: 2px;
+    color: white;
+    letter-spacing: 2px;
+}
+.three{
+    background-color: black;
+    color: blueviolet;
+    letter-spacing: 2px;
+}
+.web{
+    text-align: center;
+}
+h2{
+    color: blueviolet;
+}
+.park{
+    color: white; 
+    word-spacing: 2px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tree{
+    color: white;
+    word-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hill{
+    color: white;
+    word-spacing: 2px;
+    background-color: blueviolet;
+    margin: 2px;
+    text-shadow: 2px 2px 2px white;
+}
+.nill:target:hover{
+    color: blueviolet;
+    margin: 2px'
+
+}
